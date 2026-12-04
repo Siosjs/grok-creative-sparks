@@ -10,38 +10,53 @@
   <div class="stars"></div>
   <div class="container">
     <header>
-      <h1>✨ Grok Creative Sparks</h1>
-      <p class="subtitle">Ignite your next idea — made by Grok</p>
+      <div class="header-top">
+        <h1>✨ Grok Creative Sparks</h1>
+        <button id="langToggle" class="lang-btn" onclick="toggleLanguage()">🇻🇳 Tiếng Việt</button>
+      </div>
+      <p class="subtitle" id="subtitle">Ignite your next idea — made by Grok</p>
     </header>
 
     <div class="cards">
       <div class="card">
-        <h2>🎮 Game Idea</h2>
+        <h2 id="titleGame">🎮 Game Idea</h2>
         <div id="gameIdea" class="result">Click to generate a unique game concept!</div>
-        <button onclick="generateGame()">Generate Game Idea</button>
+        <div class="btn-group">
+          <button onclick="generateGame()" id="btnGame">Generate</button>
+          <button onclick="copyText('gameIdea')" class="copy-btn">📋 Copy</button>
+        </div>
       </div>
 
       <div class="card">
-        <h2>📖 Story Seed</h2>
+        <h2 id="titleStory">📖 Story Seed</h2>
         <div id="storySeed" class="result">Click to plant a story seed...</div>
-        <button onclick="generateStory()">Generate Story</button>
+        <div class="btn-group">
+          <button onclick="generateStory()" id="btnStory">Generate</button>
+          <button onclick="copyText('storySeed')" class="copy-btn">📋 Copy</button>
+        </div>
       </div>
 
       <div class="card">
-        <h2>🧙 Character</h2>
+        <h2 id="titleChar">🧙 Character</h2>
         <div id="character" class="result">Meet a new character!</div>
-        <button onclick="generateCharacter()">Generate Character</button>
+        <div class="btn-group">
+          <button onclick="generateCharacter()" id="btnChar">Generate</button>
+          <button onclick="copyText('character')" class="copy-btn">📋 Copy</button>
+        </div>
       </div>
 
       <div class="card">
-        <h2>💡 Challenge</h2>
+        <h2 id="titleChallenge">💡 Challenge</h2>
         <div id="challenge" class="result">Ready for a creative challenge?</div>
-        <button onclick="generateChallenge()">New Challenge</button>
+        <div class="btn-group">
+          <button onclick="generateChallenge()" id="btnChallenge">New Challenge</button>
+          <button onclick="copyText('challenge')" class="copy-btn">📋 Copy</button>
+        </div>
       </div>
     </div>
 
     <footer>
-      <p>Special project created with Grok • Open source on GitHub</p>
+      <p id="footerText">Special project created with Grok • Open source on GitHub</p>
     </footer>
   </div>
   <script src="script.js"></script>
